@@ -6,7 +6,6 @@ AOS.init({
 });
 
 /* ===== LOVE COUNTER ===== */
-// GANTI tanggal jadian kamu (format: YYYY-MM-DDTHH:MM:SS)
 // Tanggal jadian: 3 November 2026, jam 23:25
 const startDate = new Date(2026, 10, 3, 23, 25, 0).getTime();
 
@@ -60,7 +59,7 @@ musicBtn.addEventListener('click', () => {
   isPlaying = !isPlaying;
 });
 
-// Coba autoplay setelah interaksi pertama
+// Coba autoplay setelah interaksi pertama (klik di mana saja)
 document.body.addEventListener('click', function startOnce() {
   if (!isPlaying) {
     bgMusic.play().then(() => {
@@ -71,7 +70,7 @@ document.body.addEventListener('click', function startOnce() {
   document.body.removeEventListener('click', startOnce);
 }, { once: true });
 
-/* ===== SURAT CINTA (ENVELOPE) ===== */
+/* ===== SURAT CINTA (ANIMASI KETIK MANUAL) ===== */
 const envelope = document.getElementById('envelope');
 const letterContent = document.getElementById('letterContent');
 const typedTextElement = document.getElementById('typedText');
