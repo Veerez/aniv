@@ -5,26 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Happy 1st Month Anniversary ❤️</title>
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
-
-  <!-- AOS (Animate On Scroll) -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
-
-  <!-- Custom CSS -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- ===== MUSIC PLAYER ===== -->
-  <button id="musicToggle" class="music-btn" title="Play/Pause Musik">🎵</button>
-  <audio id="bgMusic" loop>
-    <source src="assets/music/lagu.mp3" type="audio/mpeg" />
-  </audio>
+  <!-- TOMBOL MUSIK DI PALING ATAS (STATIS, BUKAN OVERLAY) -->
+  <div class="top-bar">
+    <button id="musicToggle" class="music-btn" title="Play/Pause Musik">🎵 Putar Musik</button>
+    <audio id="bgMusic" loop>
+      <source src="assets/images/musik.mp3" type="audio/mpeg" />
+    </audio>
+  </div>
 
-  <!-- ===== HERO SECTION ===== -->
+  <!-- HERO SECTION -->
   <section class="hero" id="hero">
     <div class="particles" id="particles"></div>
     <div class="hero-content" data-aos="fade-up">
@@ -35,7 +32,7 @@
     </div>
   </section>
 
-  <!-- ===== LOVE COUNTER ===== -->
+  <!-- LOVE COUNTER -->
   <section class="counter-section" id="counter">
     <h2 data-aos="fade-up">Kita Bersama Sejak</h2>
     <p class="counter-date" data-aos="fade-up">03 November 2026</p>
@@ -47,11 +44,10 @@
     </div>
   </section>
 
-  <!-- ===== TIMELINE ===== -->
+  <!-- TIMELINE -->
   <section class="timeline-section" id="timeline">
     <h2 data-aos="fade-up">Momen Kita</h2>
     <div class="timeline">
-      <!-- Item 1 -->
       <div class="timeline-item left" data-aos="fade-right">
         <div class="timeline-content">
           <img src="assets/images/foto1.png" alt="First chat" />
@@ -60,7 +56,6 @@
           <p>Awal mula semuanya dimulai dari sini...</p>
         </div>
       </div>
-      <!-- Item 2 -->
       <div class="timeline-item right" data-aos="fade-left">
         <div class="timeline-content">
           <img src="assets/images/foto2.png" alt="First date" />
@@ -69,7 +64,6 @@
           <p>Momen kita selalu berdua saat lainnya sedang sibuk.</p>
         </div>
       </div>
-      <!-- Item 3 -->
       <div class="timeline-item left" data-aos="fade-right">
         <div class="timeline-content">
           <img src="assets/images/foto3.jpg" alt="Jadian" />
@@ -78,7 +72,6 @@
           <p>Hari di mana kita memutuskan bersama.</p>
         </div>
       </div>
-      <!-- Item 4 -->
       <div class="timeline-item right" data-aos="fade-left">
         <div class="timeline-content">
           <img src="assets/images/foto4.png" alt="Momen lucu" />
@@ -87,7 +80,6 @@
           <p>Ketawa bareng yang ga akan terlupakan.</p>
         </div>
       </div>
-      <!-- Item 5 -->
       <div class="timeline-item left" data-aos="fade-right">
         <div class="timeline-content">
           <img src="assets/images/foto5.png" alt="Momen spesial" />
@@ -99,7 +91,7 @@
     </div>
   </section>
 
-  <!-- ===== GALERI ===== -->
+  <!-- GALERI -->
   <section class="gallery-section" id="gallery">
     <h2 data-aos="fade-up">Galeri Kenangan</h2>
     <div class="gallery-grid">
@@ -115,12 +107,12 @@
     </div>
   </section>
 
-  <!-- ===== SURAT CINTA ===== -->
+  <!-- SURAT CINTA -->
   <section class="letter-section" id="letter">
     <h2 data-aos="fade-up">Surat Cinta 💌</h2>
     <div class="envelope" id="envelope" data-aos="zoom-in">
       <div class="envelope-front">
-        <p>Klik untuk membuka 💌</p>
+        <p>Klik untuk membuka</p>
       </div>
     </div>
     <div class="letter-content" id="letterContent">
@@ -128,7 +120,7 @@
     </div>
   </section>
 
-  <!-- ===== ALASAN SAYANG ===== -->
+  <!-- ALASAN SAYANG -->
   <section class="reasons-section" id="reasons">
     <h2 data-aos="fade-up">Kenapa Aku Sayang Kamu 🌹</h2>
     <ul class="reasons-list">
@@ -141,20 +133,18 @@
     </ul>
   </section>
 
-  <!-- ===== CLOSING ===== -->
+  <!-- CLOSING -->
   <section class="closing-section" id="closing">
     <div class="closing-content" data-aos="fade-up">
       <h2>Here's to many more months with you</h2>
       <p>Terima kasih sudah jadi bagian terindah di hidupku.</p>
-      <button class="btn surprise-btn" id="surpriseBtn">Klik untuk Kejutan </button>
+      <button class="btn surprise-btn" id="surpriseBtn">Klik untuk Kejutan</button>
       <p class="footer-text">Made with ❤️ by Icefly & Princessa</p>
     </div>
   </section>
 
-  <!-- Library JS -->
   <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-  <!-- Typed.js dihapus karena sudah diganti animasi manual -->
   <script src="js/script.js"></script>
 </body>
 </html>
