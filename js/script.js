@@ -6,7 +6,6 @@ AOS.init({
 });
 
 /* ===== LOVE COUNTER ===== */
-// Tanggal jadian: 3 November 2026, jam 23:25
 const startDate = new Date(2026, 10, 3, 23, 25, 0).getTime();
 
 function updateCounter() {
@@ -51,18 +50,20 @@ let isPlaying = false;
 musicBtn.addEventListener('click', () => {
   if (isPlaying) {
     bgMusic.pause();
+    musicBtn.textContent = '🎵 Putar Musik';
     musicBtn.classList.remove('playing');
   } else {
     bgMusic.play().catch(() => {});
+    musicBtn.textContent = '⏸️ Jeda Musik';
     musicBtn.classList.add('playing');
   }
   isPlaying = !isPlaying;
 });
 
-// Coba autoplay setelah interaksi pertama (klik di mana saja)
 document.body.addEventListener('click', function startOnce() {
   if (!isPlaying) {
     bgMusic.play().then(() => {
+      musicBtn.textContent = '⏸️ Jeda Musik';
       musicBtn.classList.add('playing');
       isPlaying = true;
     }).catch(() => {});
@@ -75,35 +76,23 @@ const envelope = document.getElementById('envelope');
 const letterContent = document.getElementById('letterContent');
 const typedTextElement = document.getElementById('typedText');
 
-const letterText = `Sayang, terima kasih sudah hadir di hidupku.
-Satu bulan ini terasa singkat, tapi penuh dengan tawa dan kebahagiaan.
-Aku bersyukur bisa mengenalmu dan menjalani hari-hari bersamamu.
-Semoga kita bisa terus bersama, melewati banyak bulan dan tahun lagi.
-Aku sayang kamu, selalu. ❤️`;
+const letterText = `Sayang, terima kasih sudah hadir di hidupku. Satu bulan ini terasa singkat, tapi penuh dengan tawa dan kebahagiaan. Aku bersyukur bisa mengenalmu dan menjalani hari-hari bersamamu. Semoga kita bisa terus bersama, melewati banyak bulan dan tahun lagi. Aku sayang kamu, selalu. ❤️`;
 
 envelope.addEventListener('click', () => {
-  // Sembunyikan amplop dan tampilkan kotak surat
   envelope.style.display = 'none';
   letterContent.classList.add('show');
 
-  // Efek ketik manual (tanpa library Typed.js)
   let i = 0;
-  typedTextElement.innerHTML = ""; // Kosongkan teks awal
+  typedTextElement.innerHTML = ""; 
   
   function typeWriter() {
     if (i < letterText.length) {
-      // Ganti enter (\n) menjadi <br> agar baris baru terbaca di HTML
-      if (letterText.charAt(i) === '\n') {
-        typedTextElement.innerHTML += '<br>';
-      } else {
-        typedTextElement.innerHTML += letterText.charAt(i);
-      }
+      typedTextElement.innerHTML += letterText.charAt(i);
       i++;
-      setTimeout(typeWriter, 40); // Kecepatan ketik (40ms per huruf)
+      setTimeout(typeWriter, 40); 
     }
   }
   
-  // Mulai ketik setelah kotak muncul
   setTimeout(typeWriter, 300);
 });
 
@@ -111,7 +100,6 @@ envelope.addEventListener('click', () => {
 const surpriseBtn = document.getElementById('surpriseBtn');
 
 surpriseBtn.addEventListener('click', () => {
-  // Confetti
   confetti({
     particleCount: 150,
     spread: 90,
@@ -119,7 +107,6 @@ surpriseBtn.addEventListener('click', () => {
     colors: ['#FFB6C1', '#E6E6FA', '#D4AF37', '#ff8fab'],
   });
 
-  // Confetti kedua (delay)
   setTimeout(() => {
     confetti({
       particleCount: 100,
@@ -138,7 +125,7 @@ surpriseBtn.addEventListener('click', () => {
   }, 400);
 });
 
-/* ===== CURSOR HEART TRAIL (DESKTOP) ===== */
+/* ===== CURSOR HEART TRAIL ===== */
 if (window.matchMedia('(pointer: fine)').matches) {
   document.addEventListener('mousemove', (e) => {
     if (Math.random() > 0.85) {
